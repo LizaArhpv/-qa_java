@@ -20,7 +20,7 @@ public class LionTests {
     @Test
     public void getKittensTest() throws Exception {
         Lion lion = new Lion("Самец", feline);
-        Mockito.when(lion.getKittens()).thenReturn(1);
+        Mockito.when(lion.getKittens()).thenReturn(1); //то есть это не подходит?
         lion.getKittens();
         Mockito.verify(feline, Mockito.times(1)).getKittens();
     }
